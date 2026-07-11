@@ -1,0 +1,23 @@
+.nutrition-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.nutrition-card {
+  background: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nutrition-card h2 {
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.nutrition-card p {
+  font-size: 18px;
+  margin: 10px 0;
+}

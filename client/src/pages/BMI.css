@@ -1,0 +1,33 @@
+.bmi-container {
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.bmi-form input {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.bmi-form button {
+  padding: 10px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.bmi-result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f2f2f2;
+  border-radius: 10px;
+}
