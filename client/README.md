@@ -80,7 +80,7 @@ npm start
 ```
 ## 🎥 Demo Video
 
-▶️ https://drive.google.com/file/d/1zUrXFYi_J6bLDkMGj3htJn3L1TmKiU3c/view?usp=sharing
+[▶️ Watch the Nutrition Assistant Demo Video](https://drive.google.com/file/d/1zUrXFYi_J6bLDkMGj3htJn3L1TmKiU3c/view?usp=sharing)
 
 ---
 
