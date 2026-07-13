@@ -6,14 +6,15 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 
 ## 🚀 Features
 
-- User Registration and Login
-- Secure JWT Authentication
-- Add Daily Meals
-- View Meal History
-- Edit and Delete Meals
-- Dashboard with Nutrition Summary
-- BMI Calculator
-- Responsive User Interface
+- 👤 User Registration and Login
+- 🔐 Secure JWT Authentication
+- 🍽️ Add Daily Meals
+- 📋 View Meal History
+- ✏️ Edit Meals
+- 🗑️ Delete Meals
+- 📊 Dashboard with Nutrition Summary
+- ⚖️ BMI Calculator
+- 📱 Responsive User Interface
 
 ---
 
@@ -22,8 +23,8 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 ### Frontend
 - React.js
 - Vite
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - Axios
 - React Router DOM
@@ -38,19 +39,21 @@ A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application that 
 
 ### Authentication
 - JSON Web Token (JWT)
-- bcrypt
+- bcrypt.js
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 NutritionAssistant/
 │
 ├── client/
 ├── server/
-├── mern documents/
-└── README.md
+├── config/
+├── Mern PhaseWise documents/
+├── README.md
+└── .gitignore
 ```
 
 ---
@@ -60,10 +63,10 @@ NutritionAssistant/
 ### Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/HarshithaMangali/NutritionAssistant.git
 ```
 
-### Install frontend dependencies
+### Install Frontend Dependencies
 
 ```bash
 cd client
@@ -71,21 +74,53 @@ npm install
 npm run dev
 ```
 
-### Install backend dependencies
+### Install Backend Dependencies
 
 ```bash
 cd server
 npm install
 npm start
 ```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of the following pages:
+
+- Home Page
+- Login Page
+- Registration Page
+- Dashboard
+- Add Meal
+- Meal History
+- BMI Calculator
+
+---
+
 ## 🎥 Demo Video
 
-[▶️ Watch the Nutrition Assistant Demo Video](https://drive.google.com/file/d/1zUrXFYi_J6bLDkMGj3htJn3L1TmKiU3c/view?usp=sharing)
+▶️ **[Watch the Nutrition Assistant Demo Video](https://drive.google.com/file/d/1zUrXFYi_J6bLDkMGj3htJn3L1TmKiU3c/view?usp=sharing)**
+
+---
+
+## 📄 Project Documents
+
+The repository also contains:
+
+- 📘 Project Report
+- 📑 PPT Presentation
+- 🏗️ Architecture Documents
+- 📸 Project Screenshots
+
+These are available in the **Mern PhaseWise documents** folder.
 
 ---
 
 ## 👩‍💻 Author
 
-**Harshitha**
+**Harshitha Mangali**
 
 B.Tech – Electronics and Communication Engineering (ECE)
+
+GitHub: https://github.com/HarshithaMangali
